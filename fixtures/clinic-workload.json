@@ -1,0 +1,46 @@
+{
+  "note": "Fictional clinic AI workload. Model prices in the code are simulation numbers.",
+  "monthly_budget_usd": 150,
+  "tasks": [
+    {
+      "id": "faq-replies",
+      "complexity": 1,
+      "risk": "low",
+      "input_tokens": 600,
+      "output_tokens": 150,
+      "calls_per_day": 400
+    },
+    {
+      "id": "appointment-booking",
+      "complexity": 2,
+      "risk": "medium",
+      "input_tokens": 1200,
+      "output_tokens": 300,
+      "calls_per_day": 120
+    },
+    {
+      "id": "complaint-handling",
+      "complexity": 4,
+      "risk": "medium",
+      "input_tokens": 2500,
+      "output_tokens": 600,
+      "calls_per_day": 15
+    },
+    {
+      "id": "medical-triage-escalation",
+      "complexity": 3,
+      "risk": "high",
+      "input_tokens": 2000,
+      "output_tokens": 500,
+      "calls_per_day": 10
+    },
+    {
+      "id": "monthly-report-summary",
+      "complexity": 3,
+      "risk": "low",
+      "input_tokens": 20000,
+      "output_tokens": 1500,
+      "calls_per_day": 1
+    }
+  ]
+}
